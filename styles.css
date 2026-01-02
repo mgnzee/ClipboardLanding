@@ -1,0 +1,186 @@
+*{
+    box-sizing: border-box;
+    font-family: "Bai Jamjuree", sans-serif;
+}
+html{
+    font-size: 18px;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+h1, h2, h3{
+    color: var(--gray700);
+}
+p{
+    color: var(--gray500);
+    margin: 0;
+}
+.wrapper{
+    text-align: center;
+}
+.header{
+    padding-top: 5rem;
+    text-align: center;
+}
+.header-bg{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: -1;
+}
+.header-title{
+    max-width: 40rem;
+    margin: 0 auto;
+}
+.downloads{
+    margin-top: 4rem;
+}
+.download{
+    padding: 1rem;
+    margin: 0.5rem;
+    border-radius: 2rem;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    width: 12rem;
+    display: inline-block;
+}
+.download:hover{
+    text-decoration: none;
+}
+.section{
+    margin-top: 8rem;
+}
+.section-header{
+    max-width: 50%;
+    margin: 0 auto;
+}
+.snippets{
+    display: flex;
+    flex-direction: row;
+    margin-top: 4rem;
+}
+.snippets > div{
+    width: 50%;
+}
+.comp-wrapper{
+    overflow: hidden;
+    text-align: right;
+}
+.computer-image{
+    display: block;
+    margin-left: auto;
+}
+.options{
+    text-align: left;
+    padding-left: 4rem;
+    margin: auto 0 auto 0;
+}
+.option-item{
+    max-width: 24rem;
+    margin-top: 2rem;
+}
+.option-item h3{
+    margin: 0 0 0.1rem 0;
+}
+.image-devices{
+    margin-top: 4rem;
+}
+.tools{
+    margin: 4rem auto 0 auto;
+    display: flex;
+    flex-direction: row;
+    max-width: 75%;
+    justify-content: space-between;
+}
+.tool-item{
+    width: 30%;
+}
+.companies{
+    margin: 4rem auto 0 auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 75%;
+}
+.get-product{
+    margin: 8rem auto 0 auto;
+    max-width: 40rem;
+}
+.downloads-2{
+    margin-top: 2rem;
+}
+footer{
+    background-color: var(--gray100);
+    margin-top: 10rem;
+    padding: 2rem;
+}
+.footer-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 75%;
+    margin: 0 auto;
+}
+.links{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    text-align: left;
+    margin-left: 8rem;
+}
+.links a{
+    color: var(--gray700);
+    text-decoration: none;
+}
+.links a:hover{
+    color: var(--green500);
+}
+.logo-smaller{
+    width: 3rem;
+    height: 3rem;
+    align-self: flex-start;
+}
+.social{
+    margin-left: auto;
+}
+.soc{
+    margin-left: 1rem;
+}
+.soc:hover{
+    color: var(--green500);    
+}
+
+
+
+.green500{
+    background-color: var(--green500);
+}
+.blue100{
+    background-color: var(--blue100);
+}
+.attribution {
+    text-align: center;
+    margin: 5rem auto 2rem auto;
+    background-color: white;
+    border-radius: 0.5rem;
+    padding: 2rem;
+    width: fit-content;
+}
+.attribution a {
+    color: var(--purple500);
+}
+.attribution a:hover{
+    text-decoration: none;
+}
+
+*{
+    --green500: hsl(171, 66%, 44%);
+    --blue100: hsl(233, 100%, 69%);
+    --gray700: hsl(210, 10%, 33%);
+    --gray500: hsl(201, 11%, 66%);
+    --gray100: hsl(206, 29%, 89%);
+}
